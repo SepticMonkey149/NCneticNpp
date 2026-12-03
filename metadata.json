@@ -1,0 +1,5 @@
+{
+  "name": "NCneticNpp",
+  "description": "G-code CNC backplot, syntax highlighter, and 3D toolpath simulator ported from NCneticNpp.",
+  "requestFramePermissions": []
+}
